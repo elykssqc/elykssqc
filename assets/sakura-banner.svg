@@ -1,0 +1,76 @@
+<svg xmlns="http://w3.org" viewBox="0 0 850 380" width="100%" height="100%">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; rx: 12px; }
+    .ascii { font-family: 'Courier New', Courier, monospace; font-size: 13px; font-weight: bold; white-space: pre; }
+    .p-light { fill: #fce7f3; }
+    .p-soft { fill: #f9a8d4; }
+    .p-mid { fill: #f472b6; }
+    .p-deep { fill: #db2777; }
+    .trunk { fill: #854d0e; }
+    .grass { fill: #15803d; }
+    .grass-petal { fill: #f472b6; }
+    
+    /* Swaying canopy */
+    .canopy { animation: sway 6s infinite ease-in-out; transform-origin: 425px 220px; }
+    @keyframes sway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(0.8deg); }
+    }
+
+    /* Falling petals */
+    .petal { font-family: 'Courier New', Courier, monospace; font-size: 14px; font-weight: bold; fill: #f9a8d4; animation: fall 5s infinite linear; opacity: 0; }
+    .d1 { animation-delay: 0.2s; }
+    .d2 { animation-delay: 1.1s; }
+    .d3 { animation-delay: 2.0s; }
+    .d4 { animation-delay: 2.9s; }
+    .d5 { animation-delay: 3.7s; }
+    .d6 { animation-delay: 4.4s; }
+
+    @keyframes fall {
+      0% { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translate(-75px, 140px) rotate(180deg); opacity: 0; }
+    }
+  </style>
+
+  <!-- Background Frame -->
+  <rect class="bg" x="2" y="2" width="846" height="376" />
+
+  <!-- Swaying Tree Canopy -->
+  <g class="canopy">
+    <text x="155" y="42" class="ascii p-light">                 . * . * @ # * . * . * @ # * . * .                 </text>
+    <text x="155" y="58" class="ascii p-soft">            . * @ # % * @ # * @ % # * @ # * % @ # * . .            </text>
+    <text x="155" y="74" class="ascii p-light">        * @ # % * @ # * % @ # % * @ # * % @ # * @ % # * .          </text>
+    <text x="155" y="90" class="ascii p-mid">     . @ # * % @ # * @ % # * @ # % * @ # * % @ # * @ % # @ * .     </text>
+    <text x="155" y="106" class="ascii p-soft">   * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ # * .   </text>
+    <text x="155" y="122" class="ascii p-mid">  @ * # % @ # * % @ # * % @ # * % @ # * % @ # * % @ # * % @ # * @  </text>
+    <text x="155" y="138" class="ascii p-deep"> * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ * </text>
+    <text x="155" y="154" class="ascii p-mid">  . * @ # % * @ # * % @ # * % @ # * % @ # * % @ # * % @ # * @ * .  </text>
+    <text x="155" y="170" class="ascii p-deep">     * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ * # % @ *     </text>
+    <text x="155" y="186" class="ascii p-mid">         . * @ # % * @ # * % @ # * % @ # * % @ # * @ * .           </text>
+    <text x="155" y="202" class="ascii p-deep">              * # % @ * # .         . # * @ % # *                  </text>
+  </g>
+
+  <!-- Tree Trunk & Branches -->
+  <text x="155" y="202" class="ascii trunk">                          \ \     / /                              </text>
+  <text x="155" y="218" class="ascii trunk">                           \ \   / /                               </text>
+  <text x="155" y="234" class="ascii trunk">                            \ | | /                                </text>
+  <text x="155" y="250" class="ascii trunk">                             || ||                                 </text>
+  <text x="155" y="266" class="ascii trunk">                             || ||                                 </text>
+  <text x="155" y="282" class="ascii trunk">                            /|| ||\                                </text>
+  <text x="155" y="298" class="ascii trunk">                          _/ || || \_                              </text>
+  <text x="155" y="314" class="ascii trunk">                        _/   || ||   \_                            </text>
+
+  <!-- Ground & Fallen Petals -->
+  <text x="85" y="330" class="ascii grass">..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..,,,..</text>
+  <text x="140" y="330" class="ascii grass-petal">  *   .      ~    *   .        .   *    ~      .    *   ~    .      *  </text>
+
+  <!-- Animated Falling Petals -->
+  <text x="240" y="175" class="petal d1">*</text>
+  <text x="330" y="190" class="petal d2">~</text>
+  <text x="410" y="165" class="petal d3">*</text>
+  <text x="510" y="185" class="petal d4">.</text>
+  <text x="590" y="170" class="petal d5">~</text>
+  <text x="650" y="195" class="petal d6">*</text>
+</svg>
