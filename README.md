@@ -1,6 +1,6 @@
-<h3 align="center">
-  Yohoo!
-</h3>
+<h2 align="center">
+ 💠 ═════════════════════⊹⊱≼Yohoo!≽⊰⊹═════════════════════ 💠
+</h2>
 
 <p align="center">
   <img src="assets/train_sleep_duo.gif" alt="Late night train pixel scene" width="760" />
@@ -8,5 +8,5 @@
 
 <p align="center">
   Student, wannabe game dev & digital artist<br/>
-  <sub>pixel art · lighting & atmosphere · game mechanics · python & c#</sub>
+  <sub>Krita user 🔹 story enjoyer 🔹 python & c#</sub>
 </p>
